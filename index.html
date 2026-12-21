@@ -3,94 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Robert Welles · Projects</title>
-<meta name="description" content="Robert Welles builds hardware and software products: precision indoor tracking, RF product identification, RF test tools and computer vision.">
+<title>Robert Welles</title>
 <style>
-:root{--bg:#0b0d12;--card:#12151d;--line:#232837;--text:#e8ebf2;--muted:#9aa3b5;--accent:#7fe3ff}
-@media (prefers-color-scheme:light){:root{--bg:#f7f8fa;--card:#fff;--line:#e2e5ec;--text:#141821;--muted:#5a6375;--accent:#0b7fa6}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{padding:96px 0 56px}
-h1{margin:0 0 12px;font-size:clamp(36px,6vw,60px);line-height:1.05;letter-spacing:-.03em;font-weight:650}
-.lead{margin:0;max-width:44ch;font-size:clamp(18px,2.2vw,21px);color:var(--muted)}
-.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:550;font-size:15px}
-.btn:hover{border-color:var(--accent);color:var(--accent)}
-h2{margin:0 0 20px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:96px}
-@media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}header{padding:64px 0 40px}}
-.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line);background:#000}
-.body{display:flex;flex-direction:column;gap:10px;padding:22px 22px 24px;flex:1}
-.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h3{margin:0;font-size:24px;letter-spacing:-.02em}
-.card p{margin:0;color:var(--muted)}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
-.tags span{font-size:12.5px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-.card .links{margin-top:auto;padding-top:12px}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+body{margin:0;background:#fff;color:#1a1d24;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){body{background:#0d1016;color:#e6e9ef}a{color:#7fc8ff}}
+main{max-width:680px;margin:0 auto;padding:72px 24px}
+h1{margin:0 0 6px;font-size:34px;letter-spacing:-.02em}
+.sub{margin:0 0 40px;opacity:.7}
+ul{list-style:none;padding:0;margin:0}
+li{padding:16px 0;border-top:1px solid #8883}
+li a{font-weight:600}
+li p{margin:4px 0 0;opacity:.75}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Robert Welles</h1>
-    <p class="lead">I build products where hardware meets software: indoor positioning, RF product identification, RF test tools and computer vision.</p>
-    <div class="links">
-      <a class="btn" href="https://github.com/robertwelles">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/robert-welles-2380a73b0/">LinkedIn</a>
-    </div>
-  </header>
-
-  <h2>Projects</h2>
-  <main class="grid">
-    <article class="card">
-      <img src="assets/tracking.webp" alt="Live floor view: every worker's position on a 3D model of the store, with their current task" loading="lazy">
-      <div class="body">
-        <div class="kicker">Hardware + software · Positioning</div>
-        <h3>Precision Indoor Tracking</h3>
-        <p>Ultra-wideband positioning, accurate to about 10 cm, fused onto a 3D model of a store. Anchors range to a worker's iPhone or tag, a multilateration and Kalman pipeline solves their position, and the app routes them shelf by shelf.</p>
-        <div class="tags"><span>UWB</span><span>Multilateration</span><span>Kalman filter</span><span>three.js</span><span>iOS</span></div>
-        <div class="links"><a class="btn" href="tracking.html">Technical write-up</a></div>
-      </div>
-    </article>
-
-    <article class="card">
-      <img src="assets/ithildin.webp" alt="The Ithildin website hero" loading="lazy">
-      <div class="body">
-        <div class="kicker">Founder · Hardware</div>
-        <h3>Ithildin</h3>
-        <p>Sub-cent RF product identification. One tag follows a product from the factory to the shelf to the loading dock, read by readers on conveyors, docks, shelves and exits. Patent pending.</p>
-        <div class="tags"><span>RF</span><span>Hardware</span><span>Supply chain</span></div>
-        <div class="links"><a class="btn" href="https://robertwelles.github.io/ithildin/">Website</a><a class="btn" href="https://github.com/robertwelles/ithildin">Code</a></div>
-      </div>
-    </article>
-
-    <article class="card">
-      <img src="assets/sweeppilot.webp" alt="SweepPilot during a 25-step turntable procedure" loading="lazy">
-      <div class="body">
-        <div class="kicker">Open source · RF test</div>
-        <h3>SweepPilot</h3>
-        <p>Hands-free, procedure-driven sweeping for NanoVNA vector network analyzers. Say "sweep" and the next file in your test plan is measured and saved. Built on NanoVNA-Saver's engine, tested end to end against a simulated VNA.</p>
-        <div class="tags"><span>Python</span><span>Qt</span><span>Offline voice</span><span>VNA</span></div>
-        <div class="links"><a class="btn" href="https://github.com/robertwelles/sweeppilot">Code</a></div>
-      </div>
-    </article>
-
-    <article class="card">
-      <img src="assets/sky-detector.webp" alt="Sky Detector's pipeline: input frame, motion regions, edges, and the 11 birds kept" loading="lazy">
-      <div class="body">
-        <div class="kicker">Open source · Computer vision</div>
-        <h3>Sky Detector</h3>
-        <p>Finds birds, drones and aircraft in video even when they are a few pixels wide. Cheap motion detection and a closed-contour contrast test filter out clouds and branches before YOLOv8 classifies what's left.</p>
-        <div class="tags"><span>Python</span><span>OpenCV</span><span>YOLOv8</span></div>
-        <div class="links"><a class="btn" href="https://github.com/robertwelles/sky-detector">Code</a></div>
-      </div>
-    </article>
-  </main>
-</div>
-<footer><div class="wrap">© 2026 Robert Welles</div></footer>
+<main>
+  <h1>Robert Welles</h1>
+  <p class="sub"><a href="https://github.com/robertwelles">GitHub</a> · <a href="https://www.linkedin.com/in/robert-welles-2380a73b0/">LinkedIn</a></p>
+  <ul>
+    <li><a href="https://github.com/robertwelles/precision-indoor-tracking">Precision Indoor Tracking</a><p>UWB indoor positioning to about 10 cm: multilateration, Kalman filtering, accuracy estimates.</p></li>
+    <li><a href="https://github.com/robertwelles/sweeppilot">SweepPilot</a><p>Hands-free, voice-driven sweeping for NanoVNA vector network analyzers.</p></li>
+    <li><a href="https://github.com/robertwelles/sky-detector">Sky Detector</a><p>Finds birds, drones and aircraft in video when they're only a few pixels wide.</p></li>
+    <li><a href="https://github.com/robertwelles/ithildin">Ithildin</a><p>Website for a low-cost RF product identification tag.</p></li>
+  </ul>
+</main>
 </body>
 </html>

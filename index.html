@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robert Welles · Projects</title>
-<meta name="description" content="Robert Welles builds hardware and software products: store operations software, RF product identification, RF test tools and computer vision.">
+<meta name="description" content="Robert Welles builds hardware and software products: precision indoor tracking, RF product identification, RF test tools and computer vision.">
 <style>
 :root{--bg:#0b0d12;--card:#12151d;--line:#232837;--text:#e8ebf2;--muted:#9aa3b5;--accent:#7fe3ff}
 @media (prefers-color-scheme:light){:root{--bg:#f7f8fa;--card:#fff;--line:#e2e5ec;--text:#141821;--muted:#5a6375;--accent:#0b7fa6}}
@@ -37,7 +37,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <div class="wrap">
   <header>
     <h1>Robert Welles</h1>
-    <p class="lead">I build products where hardware meets software: store operations, RF product identification, RF test tools and computer vision.</p>
+    <p class="lead">I build products where hardware meets software: indoor positioning, RF product identification, RF test tools and computer vision.</p>
     <div class="links">
       <a class="btn" href="https://github.com/robertwelles">GitHub</a>
       <a class="btn" href="https://www.linkedin.com/in/robert-welles-2380a73b0/">LinkedIn</a>
@@ -47,13 +47,13 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
   <h2>Projects</h2>
   <main class="grid">
     <article class="card">
-      <img src="assets/reman.webp" alt="Reman's 3D digital twin of a store: aisles, shelves and products modelled from real packages" loading="lazy">
+      <img src="assets/tracking.webp" alt="Live floor view: every worker's position on a 3D model of the store, with their current task" loading="lazy">
       <div class="body">
-        <div class="kicker">Founder · Startup</div>
-        <h3>Reman</h3>
-        <p>Software for running a store floor. A 3D digital twin of the store, live staff positions from UWB hardware, and AI that turns low shelves into restock tasks and routes them to the right person's phone.</p>
-        <div class="tags"><span>3D</span><span>UWB</span><span>Digital twin</span><span>Task routing</span></div>
-        <div class="links"><a class="btn" href="https://reman.space">reman.space</a><a class="btn" href="https://github.com/Reman246/reman-site">Website code</a></div>
+        <div class="kicker">Hardware + software · Positioning</div>
+        <h3>Precision Indoor Tracking</h3>
+        <p>Ultra-wideband positioning, accurate to about 10 cm, fused onto a 3D model of a store. Anchors range to a worker's iPhone or tag, a multilateration and Kalman pipeline solves their position, and the app routes them shelf by shelf.</p>
+        <div class="tags"><span>UWB</span><span>Multilateration</span><span>Kalman filter</span><span>three.js</span><span>iOS</span></div>
+        <div class="links"><a class="btn" href="tracking.html">Technical write-up</a></div>
       </div>
     </article>
 
